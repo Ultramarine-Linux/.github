@@ -5,11 +5,11 @@
 Ultramarine is a modern operating system that lets you just do your thing with the hardware and tools you already love.
 
 
-## 🖥️ Installing
+## Installing
 
 If you'd like to give Ultramarine a try, all of the downloads are located on our [downloads page](https://ultramarine-linux.org/download/).
 
-## 🚀 Community
+## Community
 
 Ultramarine is built by a vast community of people just like you! Whether you're interested in contributing or just want to hang out, we're active in a variety of places.
 
@@ -17,11 +17,11 @@ Our primary hub for communication is the [Fyra Labs Discord](https://fyralabs.co
 
 We also have accounts on [Mastodon/Fediverse](https://fedi.fyralabs.com/@ultramarine) and [Twitter/X](https://twitter.com/ultramarineproj) for those who want an easy feed to follow updates on.
 
-## 📚 Documentation
+## Documentation
 
 All of the documentation surrounding Ultramarine can be found on our [Wiki](https://wiki.ultramarine-linux.org/en/welcome/). If you'd like to contribute to it, please see the [Wiki's GitHub repository](https://github.com/ultramarine-Linux/wiki-new).
 
-## ⚒️ Contributing
+## Contributing
 
 Interested in contributing to Ultramarine? Check out our [contributor guide](https://wiki.ultramarine-linux.org/en/contributing/contributorguide/) to get started.
 
